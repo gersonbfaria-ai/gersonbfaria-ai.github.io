@@ -1,4 +1,4 @@
-var CACHE = "estac-pro-v11";
+var CACHE = "estac-pro-v12";
 var FILES = [
   "./index.html",
   "./manifest.json"
